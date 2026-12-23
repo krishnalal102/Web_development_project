@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TechFest 2027 participant registration">
+  <title>TechFest 2027 | Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <main class="registration">
+      <section class="event-panel" aria-label="TechFest 2027 information">
+        <div class="brand">TF<span>27</span></div>
+        <p class="eyebrow">ANNUAL TECHNOLOGY FESTIVAL</p>
+        <h1>TechFest<br><span>2027</span></h1>
+        <p class="event-summary">A September showcase of innovation, collaboration and competition for the next generation of technology professionals.</p>
+        <div class="event-details">
+          <div><strong>Date</strong><span>18-19 September 2027</span></div>
+          <div><strong>Time</strong><span>9:00 AM -5:00 PM</span></div>
+          <div><strong>Venue</strong><span>University Auditorium</span></div>
+        </div>
+      </section>
+
+      <section class="form-panel">
+        <div class="section-label">REGISTRATION</div>
+        <h2>Reserve your seat</h2>
+        <p class="intro">Complete the form below to register for TechFest 2027.</p>
+
+        <form action="#" method="post">
+          <div class="field">
+            <label for="name">Participant Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+          </div>
+
+          <div class="field-grid">
+            <div class="field">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="name@example.com" required>
+            </div>
+            <div class="field">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10" inputmode="numeric" placeholder="10-digit mobile number" required>
+            </div>
+          </div>
+
+          <div class="field-grid">
+            <div class="field">
+              <label for="dob">Date of Birth</label>
+              <input type="date" id="dob" name="dob" required>
+            </div>
+            <div class="field">
+              <label for="category">Event Category</label>
+              <select id="category" name="category" required>
+                <option value="" selected disabled>Select a category</option>
+                <option>Coding Contest</option>
+                <option>Web Design</option>
+                <option>Technical Quiz</option>
+                <option>Project Showcase</option>
+              </select>
+            </div>
+          </div>
+
+          <fieldset>
+            <legend>Participation Mode</legend>
+            <div class="options">
+              <label><input type="radio" name="mode" value="solo" required> Solo</label>
+              <label><input type="radio" name="mode" value="team"> Team (Up to 4)</label>
+            </div>
+          </fieldset>
+
+          <label class="terms">
+            <input type="checkbox" name="terms" required>
+            I accept the event rules, code of conduct, and terms &amp; conditions.
+          </label>
+
+          <div class="actions">
+            <button class="submit" type="submit">Submit &amp; Get Pass</button>
+            <button type="reset">Reset Form</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <section class="history" aria-labelledby="history-title">
+      <div class="history-heading">
+        <div>
+          <div class="section-label">OUR JOURNEY</div>
+          <h2 id="history-title">TechFest History</h2>
+        </div>
+        <p class="history-intro">Three editions of ideas, teamwork and technology that have shaped our growing student community.</p>
+      </div>
+
+      <div class="timeline">
+        <article class="history-card">
+          <span class="history-year">2025</span>
+          <h3>The Foundation</h3>
+          <p>The inaugural festival brought students together for coding, design and technical challenges across the campus.</p>
+        </article>
+        <article class="history-card">
+          <span class="history-year">2026</span>
+          <h3>Ideas in Motion</h3>
+          <p>Expanded workshops and project showcases encouraged interdisciplinary collaboration and hands-on learning.</p>
+        </article>
+        <article class="history-card">
+          <span class="history-year">2027</span>
+          <h3>The Next Chapter</h3>
+          <p>A two-day September festival focused on innovation, emerging technology and future-ready skills.</p>
+        </article>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

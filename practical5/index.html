@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal Portfolio Website of KRISHNA LAL YADAV — Computer Science Student at Rungta International Skill University.">
+  <title>KRISHNA LAL YADAV — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="home">
+    <div class="container nav-bar">
+      <a href="#home" class="brand">KRISHNA LAL YADAV<span>.dev</span></a>
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+        &#9776;
+      </button>
+      <nav id="nav-menu" class="nav-menu" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+
+    <div class="container hero">
+      <div class="hero-text">
+        <p class="eyebrow">Hello, I am</p>
+        <h1>KRISHNA LAL YADAV</h1>
+        <p class="hero-sub">
+          Computer Science Student at <strong>Rungta International Skill University</strong>
+          building responsive, accessible websites with HTML5, CSS3, and JavaScript.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-photo-wrap">
+        <img
+          src="My_pic.jpeg"
+          alt="Portrait photo of KRISHNA LAL YADAV"
+          width="210"
+          height="210"
+          class="hero-photo"
+        >
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">Introduction</h2>
+        <p class="section-lead">
+          I am a passionate B.Tech Computer Science student who loves turning ideas into clean,
+          functional web interfaces. I completed my Class X and Class XII from
+          <strong>D.A.V PUBLIC SCHOOL TENUGHAT</strong>, and I am currently sharpening
+          my skills in frontend web development, responsive design, and JavaScript programming.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <h3>HTML5</h3>
+            <p>Semantic structure, accessibility, forms, tables, and multimedia elements.</p>
+          </article>
+          <article class="skill-card">
+            <h3>CSS3</h3>
+            <p>Flexbox, CSS Grid, positioning, transitions, animations, and responsive media queries.</p>
+          </article>
+          <article class="skill-card">
+            <h3>JavaScript</h3>
+            <p>DOM manipulation, event handling, form validation, and interactive web logic.</p>
+          </article>
+          <article class="skill-card">
+            <h3>Git &amp; Deployment</h3>
+            <p>Version control with Git/GitHub and live static hosting via Netlify or Vercel.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <span class="project-tag">HTML5</span>
+            <h3>Personal Profile Webpage</h3>
+            <p>Semantic personal profile with education table, profile photo, interests, and external links.</p>
+          </article>
+          <article class="project-card">
+            <span class="project-tag">HTML5 &amp; Media</span>
+            <h3>Tech Fest 2026 Website</h3>
+            <p>College fest portal featuring an image gallery, embedded HTML5 audio theme, and event timetable.</p>
+          </article>
+          <article class="project-card">
+            <span class="project-tag">CSS Grid</span>
+            <h3>NovaGear Product Showcase</h3>
+            <p>Responsive e-commerce product grid with sale badges, hover transitions, and mobile media queries.</p>
+          </article>
+          <article class="project-card">
+            <span class="project-tag">JavaScript</span>
+            <h3>Student Marks Calculator</h3>
+            <p>Interactive web app that validates five-subject scores and computes total, percentage, and grade.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container contact-grid">
+        <div>
+          <h2 class="section-title">Contact Information</h2>
+          <p class="section-lead">Feel free to reach out for collaboration, internships, or web development projects.</p>
+          <ul class="contact-list">
+            <li><strong>Email:</strong> <a href="mailto:KRISHNA.LAL.YADAV@example.com">krishnalalyadav858@gmail.com</a></li>
+            <li><strong>Location:</strong> Bokaro, Jharkhand / Bhilai, Chhattisgarh</li>
+            <li><strong>University:</strong> Rungta International Skill University</li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/" target="_blank" rel="noopener noreferrer">github.com</a></li>
+          </ul>
+        </div>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <h3>Send a Quick Message</h3>
+          <label for="c-name">Name</label>
+          <input type="text" id="c-name" placeholder="Your name">
+
+          <label for="c-email">Email</label>
+          <input type="email" id="c-email" placeholder="you@example.com">
+
+          <label for="c-message">Message</label>
+          <textarea id="c-message" rows="3" placeholder="Write your message..."></textarea>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p id="form-feedback" class="form-feedback" role="status" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> KRISHNA LAL YADAV &bull; Deployed with GitHub &amp; Netlify/Vercel</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
